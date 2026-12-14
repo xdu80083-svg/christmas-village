@@ -1,0 +1,15 @@
+.gift-layout { display: grid; grid-template-columns: 1fr 320px; gap: 18px; }
+.page-title { margin-bottom: 6px; color: var(--xmas-yellow); }
+.page-desc { font-size: 0.88rem; color: var(--text-muted); margin-bottom: 14px; }
+.gift-form { display: flex; gap: 10px; margin-bottom: 18px; padding-bottom: 16px; border-bottom: 1px solid rgba(255,255,255,0.12); }
+.gift-form input, .gift-form select { background: rgba(8, 18, 38, 0.8); border: 1px solid var(--border-ice); color: #fff; padding: 10px 12px; border-radius: 10px; }
+.gift-form input { flex: 1; }
+.gift-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 14px; }
+.gift-card { background: linear-gradient(145deg, rgba(28, 52, 99, 0.9), rgba(14, 29, 58, 0.95)); border: 1px solid var(--border-ice); border-radius: 14px; padding: 14px; text-align: center; position: relative; }
+.gift-card.wrapped { background: repeating-linear-gradient(45deg, rgba(230, 57, 70, 0.28), rgba(230, 57, 70, 0.28) 12px, rgba(181, 31, 43, 0.35) 12px, rgba(181, 31, 43, 0.35) 24px); border-color: rgba(255, 209, 102, 0.55); cursor: pointer; }
+.tear-bar { height: 8px; background: rgba(0,0,0,0.45); border-radius: 999px; overflow: hidden; margin: 8px 0; }
+.tear-fill { height: 100%; background: repeating-linear-gradient(90deg, #ffd166, #ffd166 8px, #e63946 8px, #e63946 16px); transition: width 0.2s; }
+.steal-badge { position: absolute; top: 10px; right: 10px; background: rgba(0,0,0,0.55); font-size: 0.75rem; padding: 3px 8px; border-radius: 999px; color: var(--xmas-yellow); }
+.log-title { color: var(--xmas-yellow); }
+.log-list { max-height: 440px; overflow-y: auto; display: flex; flex-direction: column; gap: 8px; margin-top: 10px; font-size: 0.85rem; }
+.log-item { background: rgba(255,255,255,0.06); padding: 8px 10px; border-radius: 8px; border-left: 3px solid #f4a261; }

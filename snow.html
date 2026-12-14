@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>即時堆雪人與打雪仗 | 聖誕北極狂歡村</title>
+  <link rel="stylesheet" href="theme.css" />
+  <link rel="stylesheet" href="snow.css" />
+</head>
+<body>
+  <div class="aurora"></div>
+  <header>
+    <div class="brand"><span>🎄</span><h1>聖誕北極狂歡村</h1></div>
+    <nav class="nav-tabs">
+      <a href="index.html" class="tab-btn">🏠 村莊大廳</a>
+      <a href="snow.html" class="tab-btn active">⛄ 堆雪人與打雪仗</a>
+      <a href="gifts.html" class="tab-btn">🎁 交換禮物大作戰</a>
+      <a href="quiz.html" class="tab-btn">🎅 淘氣或乖寶寶測驗</a>
+    </nav>
+    <div class="status-bar">
+      <div class="online-pill"><span class="dot-live"></span>實際在線：<strong id="onlineCount">1</strong> 人</div>
+      <div class="player-badge" id="playerNameBtn">🧝 <span id="playerNameDisplay">雪花旅人</span></div>
+    </div>
+  </header>
+
+  <main>
+    <div class="snow-layout">
+      <div class="canvas-wrapper">
+        <canvas id="snowCanvas"></canvas>
+        <div class="canvas-overlay-tip">🎯 點擊雪地發射雪球！擊中移動的小精靈可得分</div>
+        <div class="score-hud">❄️ 雪仗積分：<span id="snowScore">0</span></div>
+      </div>
+      <div class="card snowman-panel">
+        <h3><span>⛄ 合體巨型雪人</span><span id="snowmanStageLabel">Lv.2 雙層雪球</span></h3>
+        <div class="progress-box">
+          <div class="height-row"><span>雪人高度：<strong id="snowmanHeight">165</strong> cm</span><span>目標：300 cm</span></div>
+          <div class="bar-track"><div class="bar-fill" id="snowmanBar"></div></div>
+          <div class="height-btn-row">
+            <button class="btn-green" id="rollSnowBtn">❄️ 滾雪球疊高 (+5 cm)</button>
+            <button class="btn-primary" id="meltSnowBtn">☀️ 融化縮水 (-5 cm)</button>
+          </div>
+        </div>
+        <div class="acc-title">🧣 幫雪人穿戴裝飾（全場同步）：</div>
+        <div class="accessory-grid">
+          <button class="acc-btn equipped" data-acc="hat">🎩 聖誕高禮帽</button>
+          <button class="acc-btn equipped" data-acc="scarf">🧣 溫暖紅圍巾</button>
+          <button class="acc-btn equipped" data-acc="nose">🥕 胡蘿蔔鼻子</button>
+          <button class="acc-btn" data-acc="arms">🌿 樹枝雙手</button>
+          <button class="acc-btn" data-acc="buttons">⚫ 煤炭鈕扣</button>
+          <button class="acc-btn" data-acc="lights">✨ 繞身小燈串</button>
+        </div>
+        <div class="mini-feed" id="snowFeed"><div>❄️ 歡迎來到北極雪仗廣場！</div></div>
+      </div>
+    </div>
+  </main>
+  <script src="script.js"></script>
+  <script src="snow.js"></script>
+</body>
+</html>
