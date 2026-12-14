@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>淘氣或乖寶寶測驗 | 聖誕北極狂歡村</title>
+  <link rel="stylesheet" href="theme.css" />
+  <link rel="stylesheet" href="quiz.css" />
+</head>
+<body>
+  <div class="aurora"></div>
+  <header>
+    <div class="brand"><span>🎄</span><h1>聖誕北極狂歡村</h1></div>
+    <nav class="nav-tabs">
+      <a href="index.html" class="tab-btn">🏠 村莊大廳</a>
+      <a href="snow.html" class="tab-btn">⛄ 堆雪人與打雪仗</a>
+      <a href="gifts.html" class="tab-btn">🎁 交換禮物大作戰</a>
+      <a href="quiz.html" class="tab-btn active">🎅 淘氣或乖寶寶測驗</a>
+    </nav>
+    <div class="status-bar">
+      <div class="online-pill"><span class="dot-live"></span>實際在線：<strong id="onlineCount">1</strong> 人</div>
+      <div class="player-badge" id="playerNameBtn">🧝 <span id="playerNameDisplay">雪花旅人</span></div>
+    </div>
+  </header>
+
+  <main>
+    <div class="card quiz-container">
+      <h2 class="quiz-title">🎅 聖誕老人官方審查機：淘氣鬼 vs 乖寶寶</h2>
+      <div class="q-box" data-q="0">
+        <h4>1. 平安夜半夜聽到客廳有腳步聲，你會怎麼做？</h4>
+        <div class="opt-list">
+          <button class="opt-btn" data-score="30">🥛 早就準備好牛奶和餅乾放在壁爐旁，乖乖躲回被窩</button>
+          <button class="opt-btn" data-score="15">👀 偷偷從門縫偷看一眼聖誕老人的馴鹿長什麼樣子</button>
+          <button class="opt-btn" data-score="5">🕸️ 在煙囪口設下鬧鐘陷阱，想把聖誕老人留住討雙倍禮物</button>
+        </div>
+      </div>
+      <div class="q-box" data-q="1">
+        <h4>2. 交換禮物拆開後發現是一包衛生紙，你的反應是？</h4>
+        <div class="opt-list">
+          <button class="opt-btn" data-score="35">🥰 真誠感謝送禮的人：「太貼心了，冬天流鼻水剛好需要！」</button>
+          <button class="opt-btn" data-score="20">😅 笑著收下，然後默默觀察等一下能不能跟別人交換</button>
+          <button class="opt-btn" data-score="5">😈 立刻在下一輪發動搶奪，把朋友的Switch搶過來！</button>
+        </div>
+      </div>
+      <div class="q-box" data-q="2">
+        <h4>3. 回顧今年，你覺得自己最常做的事是？</h4>
+        <div class="opt-list">
+          <button class="opt-btn" data-score="35">🌟 認真生活、準時赴約，還常常順手幫身邊的人加油打氣</button>
+          <button class="opt-btn" data-score="20">🛌 偶爾賴床滑手機，但關鍵時刻還是會努力把事情完成</button>
+          <button class="opt-btn" data-score="5">🍿 熬夜追劇吃宵夜，還把鬧鐘按掉五次才起床</button>
+        </div>
+      </div>
+      <div class="scanner-zone">
+        <div id="scanStatusText">請先完成上方 3 題選擇，再長按下方掌紋區 1.5 秒進行掃描</div>
+        <div class="palm-pad" id="palmPad">🖐️<div class="laser-line"></div></div>
+      </div>
+      <div id="certResultBox">
+        <canvas id="certCanvas" width="680" height="420"></canvas>
+        <div class="cert-actions">
+          <button class="btn-primary" id="downloadCertBtn">⬇️ 下載官方認證書 (PNG)</button>
+          <button class="btn-green" id="postHallBtn">📣 張貼到北極榮譽榜</button>
+        </div>
+      </div>
+      <div class="hall-section">
+        <h3>🏆 北極村審查榮譽榜</h3>
+        <div class="hall-list" id="hallList"></div>
+      </div>
+    </div>
+  </main>
+  <script src="script.js"></script>
+  <script src="quiz.js"></script>
+</body>
+</html>

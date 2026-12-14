@@ -1,0 +1,20 @@
+.quiz-container { max-width: 780px; margin: 0 auto; }
+.quiz-title { text-align: center; color: var(--xmas-yellow); margin-bottom: 14px; }
+.q-box { margin-bottom: 18px; padding: 14px; background: rgba(255, 255, 255, 0.05); border-radius: 12px; }
+.q-box h4 { margin-bottom: 10px; color: var(--xmas-yellow); }
+.opt-list { display: flex; flex-direction: column; gap: 8px; }
+.opt-btn { background: rgba(8, 18, 38, 0.75); border: 1px solid var(--border-ice); color: #fff; padding: 10px 14px; border-radius: 10px; text-align: left; cursor: pointer; }
+.opt-btn.selected { background: rgba(244, 162, 97, 0.28); border-color: var(--xmas-yellow); font-weight: 700; }
+.scanner-zone { text-align: center; padding: 22px; margin-top: 16px; background: rgba(4, 12, 28, 0.85); border: 1px dashed var(--xmas-yellow); border-radius: 16px; }
+#scanStatusText { font-weight: 700; color: #4cc9f0; }
+.palm-pad { width: 130px; height: 150px; margin: 14px auto; border-radius: 24px; border: 2px solid #4cc9f0; background: radial-gradient(circle, rgba(76, 201, 240, 0.18), rgba(8, 18, 38, 0.9)); display: grid; place-items: center; font-size: 3.4rem; position: relative; overflow: hidden; cursor: pointer; }
+.laser-line { position: absolute; left: 0; width: 100%; height: 4px; background: #4ade80; box-shadow: 0 0 12px #4ade80; top: 0; display: none; }
+.palm-pad.scanning .laser-line { display: block; animation: scanMove 0.9s linear infinite alternate; }
+@keyframes scanMove { from { top: 6%; } to { top: 90%; } }
+#certResultBox { display: none; text-align: center; margin-top: 18px; }
+#certCanvas { max-width: 100%; border-radius: 12px; border: 3px solid var(--xmas-yellow); }
+.cert-actions { margin-top: 12px; display: flex; justify-content: center; gap: 10px; }
+.hall-section { margin-top: 22px; border-top: 1px solid rgba(255,255,255,0.14); padding-top: 14px; }
+.hall-section h3 { color: var(--xmas-yellow); font-size: 1rem; }
+.hall-list { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 10px; }
+.hall-item { background: rgba(255,255,255,0.06); padding: 10px; border-radius: 10px; font-size: 0.85rem; }
